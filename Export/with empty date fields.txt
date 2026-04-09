@@ -1,0 +1,512 @@
+{
+    "statusCode": 200,
+    "headers": {
+        "Cache-Control": "no-store, max-age=0, private",
+        "Transfer-Encoding": "chunked",
+        "Vary": "Origin",
+        "Set-Cookie": "ARRAffinity=14e9430dc15d30cf27671bff56c17c911a36d5c3eea019f6970507fd1c9473c8;Path=/;HttpOnly;Secure;Domain=sharepointonline-we.azconn-we-003.p.azurewebsites.net,ARRAffinitySameSite=14e9430dc15d30cf27671bff56c17c911a36d5c3eea019f6970507fd1c9473c8;Path=/;HttpOnly;SameSite=None;Secure;Domain=sharepointonline-we.azconn-we-003.p.azurewebsites.net",
+        "Strict-Transport-Security": "max-age=31536000",
+        "X-NetworkStatistics": "0,12583332,0,0,34,24070,24070,13649",
+        "X-SharePointHealthScore": "1",
+        "X-SP-SERVERSTATE": "ReadOnly=0",
+        "DATASERVICEVERSION": "3.0",
+        "X-Download-Options": "noopen",
+        "SPClientServiceRequestDuration": "5624",
+        "IsOCDI": "0",
+        "X-DataBoundary": "EU",
+        "X-1DSCollectorUrl": "https://eu-mobile.events.data.microsoft.com/OneCollector/1.0/",
+        "X-AriaCollectorURL": "https://eu-mobile.events.data.microsoft.com/Collector/3.0/",
+        "SPRequestGuid": "4b19e1a1-90b3-d000-b238-c6145731f3e1",
+        "Request-Id": "4b19e1a1-90b3-d000-b238-c6145731f3e1",
+        "MS-CV": "oeEZS7OQANCyOMYUVzHz4Q.0",
+        "SPLogId": "4b19e1a1-90b3-d000-b238-c6145731f3e1",
+        "X-Frame-Options": "SAMEORIGIN,DENY",
+        "Content-Security-Policy": "frame-ancestors 'self' teams.microsoft.com *.teams.microsoft.com *.skype.com *.teams.microsoft.us local.teams.office.com teams.cloud.microsoft *.office365.com goals.cloud.microsoft *.powerapps.com *.powerbi.com *.yammer.com engage.cloud.microsoft word.cloud.microsoft excel.cloud.microsoft powerpoint.cloud.microsoft *.officeapps.live.com *.office.com *.microsoft365.com m365.cloud.microsoft *.cloud.microsoft *.stream.azure-test.net *.dynamics.com *.microsoft.com onedrive.live.com *.onedrive.live.com securebroker.sharepointonline.com;",
+        "MicrosoftSharePointTeamServices": "16.0.0.26712",
+        "X-Content-Type-Options": "nosniff,nosniff",
+        "X-MS-InvokeApp": "1; RequireReadOnly",
+        "P3P": "CP=\"ALL IND DSP COR ADM CONo CUR CUSo IVAo IVDo PSA PSD TAI TELo OUR SAMo CNT COM INT NAV ONL PHY PRE PUR UNI\"",
+        "X-AspNet-Version": "4.0.30319",
+        "X-Powered-By": "ASP.NET",
+        "x-ms-request-id": "4b19e1a1-90b3-d000-b238-c6145731f3e1",
+        "x-ms-environment-id": "default-0922deca-af3c-4870-acea-84b9557b046a",
+        "x-ms-tenant-id": "0922deca-af3c-4870-acea-84b9557b046a",
+        "x-ms-dlp-re": "-|-",
+        "x-ms-dlp-gu": "-|-",
+        "x-ms-dlp-ef": "-|-/-|-|-",
+        "Timing-Allow-Origin": "*",
+        "x-ms-apihub-cached-response": "true",
+        "x-ms-apihub-obo": "false",
+        "Date": "Mon, 08 Dec 2025 19:19:55 GMT",
+        "Content-Type": "multipart/mixed; boundary=batchresponse_6e34f70a-8b16-4dc5-a256-8a1533437758",
+        "Expires": "Sun, 23 Nov 2025 19:19:49 GMT",
+        "Last-Modified": "Mon, 08 Dec 2025 19:19:49 GMT",
+        "Content-Disposition": "attachment",
+        "Content-Length": "6970"
+    },
+    "body": {
+        "$content-type": "multipart/mixed; boundary=batchresponse_6e34f70a-8b16-4dc5-a256-8a1533437758",
+        "$content": "LS1iYXRjaHJlc3BvbnNlXzZlMzRmNzBhLThiMTYtNGRjNS1hMjU2LThhMTUzMzQzNzc1OA0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9odHRwDQpDb250ZW50LVRyYW5zZmVyLUVuY29kaW5nOiBiaW5hcnkNCg0KSFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9dmVyYm9zZTtjaGFyc2V0PXV0Zi04DQoNCnsiZXJyb3IiOnsiY29kZSI6Ii0xLCBNaWNyb3NvZnQuU2hhcmVQb2ludC5DbGllbnQuSW52YWxpZENsaWVudFF1ZXJ5RXhjZXB0aW9uIiwibWVzc2FnZSI6eyJsYW5nIjoiZGUtREUiLCJ2YWx1ZSI6IkVpbiBwcmltaXRpdmVyIFdlcnQga2FubiBuaWNodCBpbiBkZW4gZXJ3YXJ0ZXRlbiBUeXAgXCJFZG0uRGF0ZVRpbWVcIiBrb252ZXJ0aWVydCB3ZXJkZW4uIERldGFpbGluZm9ybWF0aW9uZW4gZmluZGVuIFNpZSBpbiBkZXIgaW5uZXJlbiBBdXNuYWhtZS4ifX19DQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2h0dHANCkNvbnRlbnQtVHJhbnNmZXItRW5jb2Rpbmc6IGJpbmFyeQ0KDQpIVFRQLzEuMSAyMDAgT0sNCkNPTlRFTlQtVFlQRTogYXBwbGljYXRpb24vanNvbjtvZGF0YT1ub21ldGFkYXRhO3N0cmVhbWluZz10cnVlO2NoYXJzZXQ9dXRmLTgNCg0KDQotLWJhdGNocmVzcG9uc2VfNmUzNGY3MGEtOGIxNi00ZGM1LWEyNTYtOGExNTMzNDM3NzU4LS0NCg==",
+        "$multipart": [
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "351"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9dmVyYm9zZTtjaGFyc2V0PXV0Zi04DQoNCnsiZXJyb3IiOnsiY29kZSI6Ii0xLCBNaWNyb3NvZnQuU2hhcmVQb2ludC5DbGllbnQuSW52YWxpZENsaWVudFF1ZXJ5RXhjZXB0aW9uIiwibWVzc2FnZSI6eyJsYW5nIjoiZGUtREUiLCJ2YWx1ZSI6IkVpbiBwcmltaXRpdmVyIFdlcnQga2FubiBuaWNodCBpbiBkZW4gZXJ3YXJ0ZXRlbiBUeXAgXCJFZG0uRGF0ZVRpbWVcIiBrb252ZXJ0aWVydCB3ZXJkZW4uIERldGFpbGluZm9ybWF0aW9uZW4gZmluZGVuIFNpZSBpbiBkZXIgaW5uZXJlbiBBdXNuYWhtZS4ifX19",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "body": {
+                            "error": {
+                                "code": "-1, Microsoft.SharePoint.Client.InvalidClientQueryException",
+                                "message": {
+                                    "lang": "de-DE",
+                                    "value": "Ein primitiver Wert kann nicht in den erwarteten Typ \"Edm.DateTime\" konvertiert werden. Detailinformationen finden Sie in der inneren Ausnahme."
+                                }
+                            }
+                        },
+                        "statusCode": 400
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            },
+            {
+                "headers": {
+                    "Content-Type": "application/http; msgtype=response",
+                    "Content-Transfer-Encoding": "binary",
+                    "Content-Length": "97"
+                },
+                "body": {
+                    "$content-type": "application/http; msgtype=response",
+                    "$content": "SFRUUC8xLjEgMjAwIE9LDQpDT05URU5ULVRZUEU6IGFwcGxpY2F0aW9uL2pzb247b2RhdGE9bm9tZXRhZGF0YTtzdHJlYW1pbmc9dHJ1ZTtjaGFyc2V0PXV0Zi04DQoNCg==",
+                    "$applicationHttp": {
+                        "headers": {},
+                        "statusCode": 200
+                    }
+                }
+            }
+        ]
+    }
+}
